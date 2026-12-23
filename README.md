@@ -42,7 +42,7 @@ it carries. No colours, no tints.
 ## Install with Homebrew
 
 ```sh
-brew install --cask keeper24/tap/pomoglass
+brew install --cask unweaver/tap/pomoglass
 ```
 
 This installs a prebuilt universal app (Apple Silicon and Intel) into `/Applications`.
@@ -56,7 +56,7 @@ it yourself as below. Update with `brew upgrade --cask pomoglass`.
 ## Build from source
 
 ```sh
-git clone https://github.com/keeper24/pomoglass.git
+git clone https://github.com/unweaver/pomoglass.git
 cd pomoglass
 ./build.sh --install
 ```
